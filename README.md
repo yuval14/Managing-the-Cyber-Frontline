@@ -92,3 +92,13 @@ Planned release formats are PDF, DOCX, and Markdown.
 **Author:** Yuval Sinay  
 **ORCID:** https://orcid.org/0000-0002-0781-1338  
 **Planned license for the original book content:** CC BY-NC-ND 4.0
+
+## Related research repositories
+
+- [Artificial Intelligence Cyber Shield](https://github.com/yuval14/Artificial-Intelligence-Cyber-Shield)
+- [Cyber Attribution](https://github.com/yuval14/Cyber-Attribution)
+- [Cybersecurity Detection Engineering](https://github.com/yuval14/Cybersecurity-Detection-Engineering)
+- [AI Security Tooling](https://github.com/yuval14/AI-Security-Tooling)
+- [Military Strategy Books](https://github.com/yuval14/Military-Strategy-Books)
+
+[Research portfolio - Yuval Sinay](https://github.com/yuval14)
