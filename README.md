@@ -1,5 +1,7 @@
 # ניהול בחזית הסייבר
 
+[Open interactive explorer](https://yuval14.github.io/Managing-the-Cyber-Frontline/) · [Research portfolio](https://yuval14.github.io/)
+
 **מנהיגות, סיכון, אנשים וקבלת החלטות בעולם של בינה מלאכותית, אי ודאות ומשברים**
 
 מאת: **יובל סיני**  
